@@ -930,11 +930,11 @@ spectra; the `full` stage performs embeddings, pairwise cosine and summaries.
 
 4. **No-FDR search accuracy**:
 
-   nine-species benchmark dataset (MSV000081382 \& **?**)
+   nine-species benchmark dataset (MSV000081382)
 
 5. **Datasets and FASTA for 1% FDR result analysis**:
 
-   nine-species benchmark dataset (MSV000081382 \& **?**)
+   nine-species benchmark dataset (MSV000081382)
 
    Arabidopsis thaliana dataset (PXD012708 \& UP000006548)
 
